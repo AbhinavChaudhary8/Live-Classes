@@ -16,8 +16,8 @@ const PORT = process.env.PORT;
 
 
 const corsOption = {
-    origin: 'http://localhost:3000',
-    credentials:true
+  origin: process.env.CLIENT_URL,
+  credentials: true
 }
 
 connectDb();
