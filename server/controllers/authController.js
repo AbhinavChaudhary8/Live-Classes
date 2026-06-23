@@ -14,7 +14,7 @@ export const register = async (req,res,next) => {
         if(userExits){
             return res.status(400).json({
                 success:false,
-                error:'User already exists eith this email'
+                error:'User already exists with this email'
             })
         }
 
